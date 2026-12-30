@@ -1,6 +1,8 @@
 
  Hi I'm vix 
 
+ i'm 17 and i'd rather not have immature 14 year olds interracting with me unless you have common sense
+
 I am a busy person  with a life , I'm not going to sit and waste my time on a ponygame 
 if you do see me online  just know that i'm only on if  oomf wants to drag me on. ( I am never online unless someone drags me on
 
